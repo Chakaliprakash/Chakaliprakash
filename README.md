@@ -201,6 +201,7 @@ Topic-wise algorithm practice with a dedicated Codeforces dashboard.
 <!-- AUTO-REPOSITORY-MAP:START -->
 | Repository | Focus |
 |---|---|
+| [SentinelX](https://github.com/Chakaliprakash/SentinelX) | Java-based intelligent cyber attack detection and response platform. |
 | [CiteWise](https://github.com/Chakaliprakash/CiteWise) | JavaScript project |
 | [DSA-Contest-Arena](https://github.com/Chakaliprakash/DSA-Contest-Arena) | JavaScript project |
 | [Portfolio](https://github.com/Chakaliprakash/Portfolio) | HTML project |
