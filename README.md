@@ -1,206 +1,243 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:07111F,30:123B55,65:087E8B,100:0B172A&text=PRAKASH%20CHAKALI&fontColor=FFFFFF&fontSize=48&fontAlignY=36&desc=JAVA%20BACKEND%20DEVELOPER%20%7C%20DSA%20%7C%20BUILDER&descAlignY=59&descSize=16&animation=twinkling" width="100%" alt="Prakash Chakali profile banner"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=750&color=22D3EE&center=true&vCenter=true&width=760&lines=Building+backend+systems+with+Java+%26+Spring+Boot;Learning+DSA+through+patterns+and+consistent+practice;Turning+ideas+into+working+software;Code.+Debug.+Learn.+Repeat." alt="Dynamic profile introduction"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:0D1B2A,55:1B263B,100:0F766E&text=Prakash%20Chakali&fontColor=F8FAFC&fontSize=42&fontAlignY=42&desc=Software%20Engineer%20%7C%20Java%20Backend%20Developer&descAlignY=68&descSize=16" width="100%" alt="Prakash Chakali — Software Engineer | Java Backend Developer"/>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Chakaliprakash&style=for-the-badge&color=0E7490&label=PROFILE+VIEWS" alt="Profile views"/>
-<a href="https://github.com/Chakaliprakash?tab=repositories"><img src="https://img.shields.io/badge/Explore-My%20Repositories-0E7490?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/></a>
-<a href="https://github.com/Chakaliprakash/Dsa_Java"><img src="https://img.shields.io/badge/DSA-Java%20Practice-7C3AED?style=for-the-badge&logo=leetcode&logoColor=white" alt="Java DSA practice"/></a>
+<p>
+  <strong>Software Engineer</strong> focused on building reliable backend systems, clean REST APIs, and maintainable full-stack applications with Java and Spring Boot.
+</p>
 
-<br/><br/>
-
-**Student | Java Backend Development | Problem Solving**
-
-*I enjoy understanding how things work, writing clean code, and improving one solution at a time.*
+<p>
+  <a href="https://github.com/Chakaliprakash?tab=repositories">Repositories</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://prakash-portfolio-seven-puce.vercel.app">Portfolio</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://github.com/Chakaliprakash/Dsa_Java">DSA Practice</a>
+  &nbsp;&middot;&nbsp;
+  Hyderabad, India
+</p>
 
 </div>
 
 ---
 
-## 🖥️ Developer Dashboard
+## About Me
 
-<table>
-<tr>
-<td width="34%" valign="top">
+I am a software engineer focused on Java and backend development, with a strong interest in how systems behave beneath high-level abstractions. My work centers on designing maintainable applications, structuring clear RESTful APIs, and modeling relational databases that keep data consistent and predictable.
 
-### 👨‍💻 Profile
+Alongside building backend and full-stack projects, I practice Data Structures and Algorithms in Java to sharpen problem-solving fundamentals. I enjoy exploring software architecture, developer productivity tools, and open-source codebases, and I am always open to learning from experienced engineers and collaborating on practical software.
 
-**Prakash Chakali**
+---
 
-- 🎓 Student
-- ☕ Java & OOP
-- ⚙️ Spring Boot & REST APIs
-- 🗄️ SQL & MySQL
-- 🧩 DSA with Java
-- 🐳 Docker fundamentals
+## Technology Stack
 
-[View GitHub Profile](https://github.com/Chakaliprakash)
-
-</td>
-<td width="66%" valign="top">
-
-### ⚡ Live GitHub Metrics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Chakaliprakash&show_icons=true&hide_border=true&rank_icon=github&bg_color=0B1220&title_color=22D3EE&icon_color=38BDF8&text_color=CBD5E1&include_all_commits=true" width="100%" alt="Live GitHub statistics"/>
-
-</div>
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<img src="https://img.shields.io/github/followers/Chakaliprakash?style=for-the-badge&logo=github&label=Followers&color=0E7490" alt="GitHub followers"/>
-<img src="https://img.shields.io/github/stars/Chakaliprakash?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&logo=github&label=Stars&color=7C3AED" alt="GitHub stars"/>
-<img src="https://img.shields.io/github/repo-size/Chakaliprakash/Dsa_Java?style=for-the-badge&logo=github&label=DSA%20Repo%20Size&color=0891B2" alt="DSA repository size"/>
-
-</div>
-
-## 🧭 Explore My Workspace
-
-<div align="center">
-
-| 🧠 Problem Solving | ⚙️ Backend Engineering | 🚀 Featured Builds |
-|:---:|:---:|:---:|
-| [Java DSA Dashboard](https://github.com/Chakaliprakash/Dsa_Java) | [SpringAI](https://github.com/Chakaliprakash/SpringAI) | [MysteryStay](https://github.com/Chakaliprakash/MysteryStay) |
-| Topic-wise solutions, patterns and Codeforces | Java, Spring Boot and AI integration | Intelligent hotel inventory platform |
-| [Open DSA README](https://github.com/Chakaliprakash/Dsa_Java#readme) | [Open SpringAI](https://github.com/Chakaliprakash/SpringAI) | [Open MysteryStay](https://github.com/Chakaliprakash/MysteryStay) |
-
-</div>
-
-## 🛠️ Technology Stack
-
-<div align="center">
-
-### Languages
-<img src="https://skillicons.dev/icons?i=java,js,html,css" alt="Java, JavaScript, HTML and CSS"/>
-
-### Backend & Database
-<img src="https://skillicons.dev/icons?i=spring,mysql,postgres" alt="Spring, MySQL and PostgreSQL"/>
-
-### Tools & Platforms
-<img src="https://skillicons.dev/icons?i=git,github,docker,maven,postman,idea,vscode" alt="Git, GitHub, Docker, Maven, Postman, IntelliJ IDEA and VS Code"/>
-
-</div>
-
-<details>
-<summary><b>What I am learning and practising</b></summary>
-
-- **Java:** OOP, Collections, Streams, Exception Handling, Multithreading
-- **Backend:** Spring Boot, REST API design, validation, authentication and layered architecture
-- **Database:** SQL, MySQL, joins, indexes and database design
-- **DSA:** Arrays, strings, hashing, two pointers, sliding window, binary search, greedy and dynamic programming
-- **Tools:** Git, GitHub, Maven, Docker and Postman
-
-</details>
-
-## 🚀 Featured Projects
+Organized by engineering discipline rather than arbitrary rankings.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🏨 [MysteryStay](https://github.com/Chakaliprakash/MysteryStay)
+**Backend Engineering**
 
-Intelligent masked hotel inventory monolith.
+<img src="https://skillicons.dev/icons?i=java,spring&theme=dark" height="36" alt="Java and Spring"/>
 
-**Stack:** Java · Spring Boot · React · MySQL
-
-</td>
-<td width="50%" valign="top">
-
-### 🏦 [Secure Digital Wallet](https://github.com/Chakaliprakash/Secure-Digital-Wallet--Banking-API)
-
-Banking API focused on secure transactions and backend workflows.
-
-**Stack:** Spring Boot · Java · REST APIs
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔍 [LogSentry](https://github.com/Chakaliprakash/LogSentry)
-
-Multithreaded log analyzer and search engine.
-
-**Stack:** Core Java · Multithreading
+`Java` &nbsp;&middot;&nbsp; `Spring Boot` &nbsp;&middot;&nbsp; `Spring Framework` &nbsp;&middot;&nbsp; `REST APIs`
 
 </td>
 <td width="50%" valign="top">
 
-### 🗃️ [MiniDB](https://github.com/Chakaliprakash/MiniDB)
+**Databases**
 
-Educational in-memory relational database management system.
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="36" alt="MySQL"/>
 
-**Stack:** Java 21
+`MySQL` &nbsp;&middot;&nbsp; `SQL` &nbsp;&middot;&nbsp; `Relational Modeling`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### ✉️ [AI Email Generator](https://github.com/Chakaliprakash/AI-Email-Generator)
+**Frontend Development**
 
-AI-assisted email writing application.
+<img src="https://skillicons.dev/icons?i=js,react,html,css&theme=dark" height="36" alt="JavaScript, React, HTML and CSS"/>
 
-**Stack:** JavaScript · AI integration
+`JavaScript` &nbsp;&middot;&nbsp; `React` &nbsp;&middot;&nbsp; `HTML` &nbsp;&middot;&nbsp; `CSS`
 
 </td>
 <td width="50%" valign="top">
 
-### 🧠 [Java DSA Practice](https://github.com/Chakaliprakash/Dsa_Java)
+**Engineering Tools**
 
-Topic-wise algorithm practice with a dedicated Codeforces dashboard.
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,idea,postman&theme=dark" height="36" alt="Git, GitHub, GitHub Actions, Docker, IntelliJ IDEA and Postman"/>
 
-**Stack:** Java 21 · DSA
+`Git` &nbsp;&middot;&nbsp; `GitHub` &nbsp;&middot;&nbsp; `GitHub Actions` &nbsp;&middot;&nbsp; `Docker` &nbsp;&middot;&nbsp; `IntelliJ IDEA` &nbsp;&middot;&nbsp; `Postman`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+**Computer Science**
+
+`Data Structures & Algorithms` &nbsp;&middot;&nbsp; `Object-Oriented Programming` &nbsp;&middot;&nbsp; `Problem Solving` &nbsp;&middot;&nbsp; `Database Fundamentals`
 
 </td>
 </tr>
 </table>
 
-## 📊 Coding & Contribution Analytics
+---
 
-<div align="center">
+## Featured Projects
 
-<a href="https://github.com/Chakaliprakash">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chakaliprakash&layout=donut-vertical&langs_count=8&hide_border=true&bg_color=0B1220&title_color=22D3EE&text_color=CBD5E1" height="220" alt="Most used languages"/>
-</a>
-<a href="https://github.com/Chakaliprakash">
-<img src="https://streak-stats.demolab.com?user=Chakaliprakash&hide_border=true&background=0B1220&ring=22D3EE&fire=F59E0B&currStreakLabel=22D3EE&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" height="220" alt="GitHub contribution streak"/>
-</a>
+A curated selection of systems and applications from my public repositories.
 
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 📅 Contribution Activity
+### MysteryStay
 
-<div align="center">
+*Intelligent Masked Hotel Booking Platform*
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Chakaliprakash&bg_color=0B1220&color=CBD5E1&line=22D3EE&point=F59E0B&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Dynamic GitHub contribution activity graph"/>
+**Problem:** Hotels carry unsold room inventory, while public discounting can erode brand pricing parity.
 
-</div>
+**Engineering:** Full-stack platform implementing a masked booking workflow, role-based access control, inventory management, and multi-criteria search over REST APIs.
 
-### 🌌 3D Contribution Universe
+**Stack:** `Java 21` `Spring Boot` `React` `MySQL` `Docker`
+
+[Repository](https://github.com/Chakaliprakash/mystery_stay) &nbsp;&middot;&nbsp; [Live Demo](https://mysterystay-six.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+### CiteWise
+
+*AI-Powered Document Research & Citation Copilot*
+
+**Problem:** General LLM responses often lack verifiable grounding in uploaded source documents.
+
+**Engineering:** RAG application combining PDFBox text extraction, overlapping chunking, BM25 retrieval, Top-K selection, and Gemini-powered answers with document, page, and chunk citations.
+
+**Stack:** `Java 21` `Spring Boot 3` `React` `Gemini API`
+
+[Repository](https://github.com/Chakaliprakash/CiteWise) &nbsp;&middot;&nbsp; [Live Demo](https://citewise-theta.vercel.app)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### SentinelX
+
+*Cyber Attack Detection & Response Platform*
+
+**Problem:** Security teams need structured visibility into suspicious events and coordinated incident response workflows.
+
+**Engineering:** Java-based detection and response platform pairing backend security services with a dedicated web interface and containerized deployment setup.
+
+**Stack:** `Java` `Spring Boot` `JavaScript` `Docker`
+
+[Repository](https://github.com/Chakaliprakash/SentinelX)
+
+</td>
+<td width="50%" valign="top">
+
+### MiniDB
+
+*In-Memory Relational Database Engine*
+
+**Problem:** High-level ORMs obscure how SQL parsing, indexing, and record storage work internally.
+
+**Engineering:** Lightweight relational DBMS written from scratch in Java 21 featuring a custom SQL parser and HashMap-based indexing for in-memory query execution.
+
+**Stack:** `Java 21` `Custom SQL Parser` `Data Structures`
+
+[Repository](https://github.com/Chakaliprakash/MiniDB)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### LogSentry
+
+*Multithreaded Log Analyzer & Search Engine*
+
+**Problem:** Sequential log inspection becomes slow and cumbersome across large application log files.
+
+**Engineering:** Core Java concurrency project designed for parallel log parsing, pattern search, and structured analysis across multiple threads.
+
+**Stack:** `Core Java` `Multithreading` `Concurrency`
+
+[Repository](https://github.com/Chakaliprakash/LogSentry)
+
+</td>
+<td width="50%" valign="top">
+
+### DSA Contest Arena
+
+*Unified Competitive Programming Archive*
+
+**Problem:** Tracking upcoming and archived algorithmic contests across Codeforces, CodeChef, and LeetCode is fragmented.
+
+**Engineering:** Contest-first practice dashboard with division filters, search, bookmarks, and local solved-problem tracking.
+
+**Stack:** `JavaScript` `HTML` `CSS`
+
+[Repository](https://github.com/Chakaliprakash/DSA-Contest-Arena) &nbsp;&middot;&nbsp; [Live Demo](https://dsa-contest-arena.vercel.app)
+
+</td>
+</tr>
+</table>
+
+---
+
+## Engineering Interests
+
+I am actively exploring and building around:
+
+- **Java Ecosystem & Backend Systems** — Designing clean, testable services with Java 21 and Spring Boot.
+- **API Design & Integration** — Structuring predictable REST contracts, validation, and authentication flows.
+- **Database Engineering** — Understanding relational schemas, indexing trade-offs, and query execution.
+- **Data Structures & Algorithms** — Practicing pattern-based problem solving in [Dsa_Java](https://github.com/Chakaliprakash/Dsa_Java).
+- **Developer Productivity Tools** — Building utilities like MiniDB and LogSentry to understand core internals.
+- **Scalable Architecture & Open Source** — Studying established codebases and applying clean engineering practices.
+
+---
+
+## Open-Source Collaboration
+
+I enjoy reading well-structured backend codebases and learning how experienced maintainers design for reliability and clarity. I am interested in:
+
+- Learning from established open-source projects in the Java and developer-tooling ecosystem.
+- Contributing practical bug fixes, test coverage, and incremental feature improvements.
+- Improving technical documentation and developer onboarding guides.
+- Collaborating with fellow engineers on backend services and full-stack tools.
+
+If you are maintaining a project or building something interesting in Java, Spring Boot, or developer tooling, feel free to reach out or open a discussion.
+
+---
+
+## GitHub Activity & Repository Directory
 
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/Chakaliprakash/Chakaliprakash/main/profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D GitHub contribution calendar"/>
 
-<sub>Generated automatically by GitHub Actions. The 3D calendar refreshes on its scheduled workflow.</sub>
+<sub>Automated 3D contribution graph refreshed via GitHub Actions.</sub>
 
 </div>
 
-## 📂 All Public Repositories
+<details>
+<summary><strong>All Public Repositories</strong> (auto-updated)</summary>
+
+<br/>
 
 <!-- AUTO-REPOSITORY-MAP:START -->
 | Repository | Focus |
 |---|---|
+| [PlacementManagement_System-Assessment-](https://github.com/Chakaliprakash/PlacementManagement_System-Assessment-) | Java project |
 | [SentinelX](https://github.com/Chakaliprakash/SentinelX) | Java-based intelligent cyber attack detection and response platform. |
 | [CiteWise](https://github.com/Chakaliprakash/CiteWise) | JavaScript project |
 | [DSA-Contest-Arena](https://github.com/Chakaliprakash/DSA-Contest-Arena) | JavaScript project |
@@ -219,28 +256,24 @@ Topic-wise algorithm practice with a dedicated Codeforces dashboard.
 | [Leave-Management-System](https://github.com/Chakaliprakash/Leave-Management-System) | Java project |
 <!-- AUTO-REPOSITORY-MAP:END -->
 
-<sub>The repository directory above is maintained automatically from my public GitHub repositories.</sub>
+</details>
 
-## 🎯 Current Focus
+---
 
-- Strengthening Java and object-oriented programming fundamentals.
-- Solving DSA problems by recognizing reusable patterns.
-- Building backend applications using Spring Boot and MySQL.
-- Learning Docker and practical deployment workflows.
-- Writing maintainable code and understanding system design fundamentals.
-
-## 🤝 Let's Connect
+## Connect
 
 <div align="center">
 
-<a href="https://github.com/Chakaliprakash"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+<p>
+  <a href="https://github.com/Chakaliprakash">GitHub</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://prakash-portfolio-seven-puce.vercel.app">Portfolio Website</a>
+</p>
+
+<sub>Design for credibility. Write for clarity. Build for maintainability.</sub>
 
 <br/><br/>
 
-**Thanks for visiting my profile!**
-
-*Keep learning. Keep building. Keep improving.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0B172A,50:087E8B,100:07111F" width="100%" alt="Profile footer"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=64&section=footer&color=0:0F766E,45:1B263B,100:0D1B2A" width="100%" alt="Profile footer"/>
 
 </div>
