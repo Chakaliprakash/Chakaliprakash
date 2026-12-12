@@ -1,96 +1,27 @@
+<!-- Profile README: Prakash Chakali -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:0D1B2A,55:1B263B,100:0F766E&text=Prakash%20Chakali&fontColor=F8FAFC&fontSize=42&fontAlignY=42&desc=Software%20Engineer%20%7C%20Java%20Backend%20Developer&descAlignY=68&descSize=16" width="100%" alt="Prakash Chakali — Software Engineer | Java Backend Developer"/>
+# Prakash Chakali
 
-<br/>
+### Software Engineer · Java Backend Developer
 
-<p>
-  <strong>Software Engineer</strong> focused on building reliable backend systems, clean REST APIs, and maintainable full-stack applications with Java and Spring Boot.
-</p>
+Building reliable backend systems, thoughtful APIs, and practical full-stack products.
 
-<p>
-  <a href="https://github.com/Chakaliprakash?tab=repositories">Repositories</a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://prakash-portfolio-seven-puce.vercel.app">Portfolio</a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://github.com/Chakaliprakash/Dsa_Java">DSA Practice</a>
-  &nbsp;&middot;&nbsp;
-  Hyderabad, India
-</p>
+[Portfolio](https://prakash-chakali-portfolio.vercel.app/) · [Projects](https://prakash-chakali-portfolio.vercel.app/work) · [Resume](https://prakash-chakali-portfolio.vercel.app/documents/Prakash_Chakali_Resume.pdf) · [Repositories](https://github.com/Chakaliprakash?tab=repositories)
+
+**Hyderabad, Telangana, India**
 
 </div>
 
 ---
 
-## About Me
+## Engineering, made practical.
 
-I am a software engineer focused on Java and backend development, with a strong interest in how systems behave beneath high-level abstractions. My work centers on designing maintainable applications, structuring clear RESTful APIs, and modeling relational databases that keep data consistent and predictable.
+I am a software engineering student focused on Java, Spring Boot, backend development, and problem-solving. I enjoy understanding how systems work beneath their abstractions—from API design and database transactions to SQL parsing, concurrency, and retrieval systems.
 
-Alongside building backend and full-stack projects, I practice Data Structures and Algorithms in Java to sharpen problem-solving fundamentals. I enjoy exploring software architecture, developer productivity tools, and open-source codebases, and I am always open to learning from experienced engineers and collaborating on practical software.
+My approach is simple: understand the problem, design clear boundaries, build reliable software, and document the decisions.
 
----
-
-## Technology Stack
-
-Organized by engineering discipline rather than arbitrary rankings.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**Backend Engineering**
-
-<img src="https://skillicons.dev/icons?i=java,spring&theme=dark" height="36" alt="Java and Spring"/>
-
-`Java` &nbsp;&middot;&nbsp; `Spring Boot` &nbsp;&middot;&nbsp; `Spring Framework` &nbsp;&middot;&nbsp; `REST APIs`
-
-</td>
-<td width="50%" valign="top">
-
-**Databases**
-
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="36" alt="MySQL"/>
-
-`MySQL` &nbsp;&middot;&nbsp; `SQL` &nbsp;&middot;&nbsp; `Relational Modeling`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**Frontend Development**
-
-<img src="https://skillicons.dev/icons?i=js,react,html,css&theme=dark" height="36" alt="JavaScript, React, HTML and CSS"/>
-
-`JavaScript` &nbsp;&middot;&nbsp; `React` &nbsp;&middot;&nbsp; `HTML` &nbsp;&middot;&nbsp; `CSS`
-
-</td>
-<td width="50%" valign="top">
-
-**Engineering Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,idea,postman&theme=dark" height="36" alt="Git, GitHub, GitHub Actions, Docker, IntelliJ IDEA and Postman"/>
-
-`Git` &nbsp;&middot;&nbsp; `GitHub` &nbsp;&middot;&nbsp; `GitHub Actions` &nbsp;&middot;&nbsp; `Docker` &nbsp;&middot;&nbsp; `IntelliJ IDEA` &nbsp;&middot;&nbsp; `Postman`
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-**Computer Science**
-
-`Data Structures & Algorithms` &nbsp;&middot;&nbsp; `Object-Oriented Programming` &nbsp;&middot;&nbsp; `Problem Solving` &nbsp;&middot;&nbsp; `Database Fundamentals`
-
-</td>
-</tr>
-</table>
-
----
-
-## Featured Projects
-
-A curated selection of systems and applications from my public repositories.
+## Selected work.
 
 <table>
 <tr>
@@ -98,62 +29,54 @@ A curated selection of systems and applications from my public repositories.
 
 ### MysteryStay
 
-*Intelligent Masked Hotel Booking Platform*
+**Intelligent masked hotel inventory platform**
 
-**Problem:** Hotels carry unsold room inventory, while public discounting can erode brand pricing parity.
+A modular-monolith booking platform that helps hotels distribute unsold room inventory through identity-masked deals.
 
-**Engineering:** Full-stack platform implementing a masked booking workflow, role-based access control, inventory management, and multi-criteria search over REST APIs.
+Java 21 · Spring Boot · React · MySQL
 
-**Stack:** `Java 21` `Spring Boot` `React` `MySQL` `Docker`
-
-[Repository](https://github.com/Chakaliprakash/mystery_stay) &nbsp;&middot;&nbsp; [Live Demo](https://mysterystay-six.vercel.app)
+[Case study](https://prakash-chakali-portfolio.vercel.app/work/mysterystay) · [Repository](https://github.com/Chakaliprakash/mystery_stay) · [Live site](https://mysterystay-six.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
 
 ### CiteWise
 
-*AI-Powered Document Research & Citation Copilot*
+**Source-cited document research assistant**
 
-**Problem:** General LLM responses often lack verifiable grounding in uploaded source documents.
+A document Q&A application using text extraction, chunking, BM25 retrieval, and Gemini-generated answers grounded in source citations.
 
-**Engineering:** RAG application combining PDFBox text extraction, overlapping chunking, BM25 retrieval, Top-K selection, and Gemini-powered answers with document, page, and chunk citations.
+Java 21 · Spring Boot · React · Gemini
 
-**Stack:** `Java 21` `Spring Boot 3` `React` `Gemini API`
-
-[Repository](https://github.com/Chakaliprakash/CiteWise) &nbsp;&middot;&nbsp; [Live Demo](https://citewise-theta.vercel.app)
+[Case study](https://prakash-chakali-portfolio.vercel.app/work/citewise) · [Repository](https://github.com/Chakaliprakash/CiteWise) · [Live site](https://citewise-theta.vercel.app/)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### SentinelX
+### MiniDB
 
-*Cyber Attack Detection & Response Platform*
+**In-memory relational database engine**
 
-**Problem:** Security teams need structured visibility into suspicious events and coordinated incident response workflows.
+A Java implementation exploring SQL parsing, command execution, in-memory row storage, and primary-key indexing.
 
-**Engineering:** Java-based detection and response platform pairing backend security services with a dedicated web interface and containerized deployment setup.
+Java 21 · SQL · HashMap
 
-**Stack:** `Java` `Spring Boot` `JavaScript` `Docker`
-
-[Repository](https://github.com/Chakaliprakash/SentinelX)
+[Case study](https://prakash-chakali-portfolio.vercel.app/work/minidb) · [Repository](https://github.com/Chakaliprakash/MiniDB)
 
 </td>
 <td width="50%" valign="top">
 
-### MiniDB
+### SentinelX
 
-*In-Memory Relational Database Engine*
+**Cybersecurity detection and response platform**
 
-**Problem:** High-level ORMs obscure how SQL parsing, indexing, and record storage work internally.
+A Java-first security monitoring platform with explainable detection rules, event correlation, actor risk scoring, and investigation workflows.
 
-**Engineering:** Lightweight relational DBMS written from scratch in Java 21 featuring a custom SQL parser and HashMap-based indexing for in-memory query execution.
+Java 21 · Spring Boot · MySQL · React
 
-**Stack:** `Java 21` `Custom SQL Parser` `Data Structures`
-
-[Repository](https://github.com/Chakaliprakash/MiniDB)
+[Case study](https://prakash-chakali-portfolio.vercel.app/work/sentinelx) · [Repository](https://github.com/Chakaliprakash/SentinelX)
 
 </td>
 </tr>
@@ -162,13 +85,11 @@ A curated selection of systems and applications from my public repositories.
 
 ### LogSentry
 
-*Multithreaded Log Analyzer & Search Engine*
+**Multithreaded log analysis**
 
-**Problem:** Sequential log inspection becomes slow and cumbersome across large application log files.
+A Core Java command-line tool for parallel log searching, filtering, and analysis using executor services.
 
-**Engineering:** Core Java concurrency project designed for parallel log parsing, pattern search, and structured analysis across multiple threads.
-
-**Stack:** `Core Java` `Multithreading` `Concurrency`
+Core Java · Concurrency · Maven
 
 [Repository](https://github.com/Chakaliprakash/LogSentry)
 
@@ -177,103 +98,85 @@ A curated selection of systems and applications from my public repositories.
 
 ### DSA Contest Arena
 
-*Unified Competitive Programming Archive*
+**Competitive programming workspace**
 
-**Problem:** Tracking upcoming and archived algorithmic contests across Codeforces, CodeChef, and LeetCode is fragmented.
+A unified contest and problem-practice dashboard for Codeforces, CodeChef, and LeetCode.
 
-**Engineering:** Contest-first practice dashboard with division filters, search, bookmarks, and local solved-problem tracking.
+JavaScript · HTML · CSS
 
-**Stack:** `JavaScript` `HTML` `CSS`
-
-[Repository](https://github.com/Chakaliprakash/DSA-Contest-Arena) &nbsp;&middot;&nbsp; [Live Demo](https://dsa-contest-arena.vercel.app)
+[Repository](https://github.com/Chakaliprakash/DSA-Contest-Arena) · [Live site](https://dsa-contest-arena.vercel.app/)
 
 </td>
 </tr>
 </table>
 
----
-
-## Engineering Interests
-
-I am actively exploring and building around:
-
-- **Java Ecosystem & Backend Systems** — Designing clean, testable services with Java 21 and Spring Boot.
-- **API Design & Integration** — Structuring predictable REST contracts, validation, and authentication flows.
-- **Database Engineering** — Understanding relational schemas, indexing trade-offs, and query execution.
-- **Data Structures & Algorithms** — Practicing pattern-based problem solving in [Dsa_Java](https://github.com/Chakaliprakash/Dsa_Java).
-- **Developer Productivity Tools** — Building utilities like MiniDB and LogSentry to understand core internals.
-- **Scalable Architecture & Open Source** — Studying established codebases and applying clean engineering practices.
+[Explore all projects and case studies →](https://prakash-chakali-portfolio.vercel.app/work)
 
 ---
 
-## Open-Source Collaboration
+## The technology.
 
-I enjoy reading well-structured backend codebases and learning how experienced maintainers design for reliability and clarity. I am interested in:
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- Learning from established open-source projects in the Java and developer-tooling ecosystem.
-- Contributing practical bug fixes, test coverage, and incremental feature improvements.
-- Improving technical documentation and developer onboarding guides.
-- Collaborating with fellow engineers on backend services and full-stack tools.
+**Backend engineering**
 
-If you are maintaining a project or building something interesting in Java, Spring Boot, or developer tooling, feel free to reach out or open a discussion.
+Java · Spring Boot · Spring Security · REST APIs · Hibernate · JPA
+
+**Data and persistence**
+
+MySQL · SQL · PostgreSQL · H2 · Redis
+
+</td>
+<td width="50%" valign="top">
+
+**Frontend**
+
+JavaScript · React · HTML · CSS · Vite
+
+**Tools and workflow**
+
+Git · GitHub Actions · Docker · Maven · Postman · IntelliJ IDEA
+
+</td>
+</tr>
+</table>
+
+## How I approach engineering.
+
+- **Reliability first.** Protect data consistency and make failure states predictable.
+- **Understand the internals.** Learn the fundamentals behind frameworks, databases, and algorithms.
+- **Clear boundaries.** Keep controllers, services, domain logic, and persistence responsibilities focused.
+- **Practical problem-solving.** Use data structures and algorithms where they improve real system behavior.
+
+## Problem-solving.
+
+I practice Data Structures and Algorithms in Java, focusing on arrays, hashing, two pointers, sliding windows, binary search, greedy algorithms, recursion, graphs, and dynamic programming.
+
+[Explore my Java DSA practice →](https://github.com/Chakaliprakash/Dsa_Java)
+
+## Experience and education.
+
+**Software Development Intern — MysteryStay**  
+Full-stack hotel inventory platform using Java, Spring Boot, React, MySQL, Hibernate, and JPA.
+
+**Codegnan IT Solutions — CiteWise Hackathon**  
+Led a three-member team in a 12-hour build, developing Java 21 and Spring Boot APIs with Gemini-powered document Q&A.
+
+**Sri Indu College of Engineering and Technology**  
+B.Tech, Computer Science and Engineering (Cyber Security) · 2022–2026
 
 ---
-
-## GitHub Activity & Repository Directory
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Chakaliprakash/Chakaliprakash/main/profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D GitHub contribution calendar"/>
+## Let's build something useful.
 
-<sub>Automated 3D contribution graph refreshed via GitHub Actions.</sub>
+Open to learning, collaboration, and practical software engineering opportunities.
 
-</div>
+[Portfolio](https://prakash-chakali-portfolio.vercel.app/) · [GitHub](https://github.com/Chakaliprakash) · [Contact](https://prakash-chakali-portfolio.vercel.app/contact)
 
-<details>
-<summary><strong>All Public Repositories</strong> (auto-updated)</summary>
-
-<br/>
-
-<!-- AUTO-REPOSITORY-MAP:START -->
-| Repository | Focus |
-|---|---|
-| [PlacementManagement_System-Assessment-](https://github.com/Chakaliprakash/PlacementManagement_System-Assessment-) | Java project |
-| [SentinelX](https://github.com/Chakaliprakash/SentinelX) | Java-based intelligent cyber attack detection and response platform. |
-| [CiteWise](https://github.com/Chakaliprakash/CiteWise) | JavaScript project |
-| [DSA-Contest-Arena](https://github.com/Chakaliprakash/DSA-Contest-Arena) | JavaScript project |
-| [Portfolio](https://github.com/Chakaliprakash/Portfolio) | HTML project |
-| [Dsa_Java](https://github.com/Chakaliprakash/Dsa_Java) | Java project |
-| [mystery_stay](https://github.com/Chakaliprakash/mystery_stay) | Java project |
-| [MysteryStay](https://github.com/Chakaliprakash/MysteryStay) | Java project |
-| [Finix_BankingFInancialTransaction](https://github.com/Chakaliprakash/Finix_BankingFInancialTransaction) | Java project |
-| [Valentine-s-Surprise-](https://github.com/Chakaliprakash/Valentine-s-Surprise-) | HTML project |
-| [SpringAI](https://github.com/Chakaliprakash/SpringAI) | Java project |
-| [MiniDB](https://github.com/Chakaliprakash/MiniDB) | An in-memory relational database management system (DBMS) written in Java 21. |
-| [LogSentry](https://github.com/Chakaliprakash/LogSentry) | A Multithreaded Log Analyzer & Search Engine in Core Java |
-| [Secure-Digital-Wallet--Banking-API](https://github.com/Chakaliprakash/Secure-Digital-Wallet--Banking-API) | JavaScript project |
-| [AI-Email-Generator](https://github.com/Chakaliprakash/AI-Email-Generator) | JavaScript project |
-| [Ecommerce](https://github.com/Chakaliprakash/Ecommerce) | JavaScript project |
-| [Leave-Management-System](https://github.com/Chakaliprakash/Leave-Management-System) | Java project |
-<!-- AUTO-REPOSITORY-MAP:END -->
-
-</details>
-
----
-
-## Connect
-
-<div align="center">
-
-<p>
-  <a href="https://github.com/Chakaliprakash">GitHub</a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://prakash-portfolio-seven-puce.vercel.app">Portfolio Website</a>
-</p>
-
-<sub>Design for credibility. Write for clarity. Build for maintainability.</sub>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=64&section=footer&color=0:0F766E,45:1B263B,100:0D1B2A" width="100%" alt="Profile footer"/>
+<sub>Designed with clarity. Built with curiosity. Improved through consistency.</sub>
 
 </div>
