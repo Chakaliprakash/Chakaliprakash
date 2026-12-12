@@ -122,6 +122,12 @@ JavaScript · HTML · CSS
 
 ## The technology.
 
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,spring,js,react,mysql,postgres,docker,git,github,idea,postman&perline=6" alt="Technology stack icons"/>
+
+</div>
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -176,6 +182,17 @@ B.Tech, Computer Science and Engineering (Cyber Security) · 2022–2026
 ---
 
 <div align="center">
+
+## GitHub at a glance.
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Chakaliprakash&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub profile statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chakaliprakash&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages"/>
+
+<img width="95%" src="https://streak-stats.demolab.com?user=Chakaliprakash&hide_border=true&theme=transparent" alt="GitHub contribution streak"/>
+
+</div>
 
 ## Let's build something useful.
 
