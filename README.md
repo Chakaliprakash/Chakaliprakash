@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:111827,55:164e63,100:0f766e&text=Prakash%20Chakali&fontColor=ffffff&fontSize=38&fontAlignY=42&desc=Software%20Engineer%20%7C%20Java%20Backend%20Developer&descAlignY=67&descSize=14" width="100%" alt="Chakaliprakash banner"/>
+
+[![Stars](https://img.shields.io/github/stars/Chakaliprakash/Chakaliprakash?style=flat-square)](https://github.com/Chakaliprakash/Chakaliprakash/stargazers) [![Forks](https://img.shields.io/github/forks/Chakaliprakash/Chakaliprakash?style=flat-square)](https://github.com/Chakaliprakash/Chakaliprakash/forks) [![Last Commit](https://img.shields.io/github/last-commit/Chakaliprakash/Chakaliprakash?style=flat-square)](https://github.com/Chakaliprakash/Chakaliprakash/commits)
+
 <!-- Profile README: Prakash Chakali -->
 <div align="center">
 
