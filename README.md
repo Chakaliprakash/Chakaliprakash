@@ -1,205 +1,181 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:111827,55:164e63,100:0f766e&text=Prakash%20Chakali&fontColor=ffffff&fontSize=38&fontAlignY=42&desc=Software%20Engineer%20%7C%20Java%20Backend%20Developer&descAlignY=67&descSize=14" width="100%" alt="Chakaliprakash banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0b1220,45:123c4a,100:0f766e&text=Prakash%20Chakali&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Java%20Backend%20%7C%20Systems%20Thinking%20%7C%20Problem%20Solving&descAlignY=60&descSize=16" width="100%" alt="Prakash Chakali — Java backend developer"/>
 
-[![Stars](https://img.shields.io/github/stars/Chakaliprakash/Chakaliprakash?style=flat-square)](https://github.com/Chakaliprakash/Chakaliprakash/stargazers) [![Forks](https://img.shields.io/github/forks/Chakaliprakash/Chakaliprakash?style=flat-square)](https://github.com/Chakaliprakash/Chakaliprakash/forks) [![Last Commit](https://img.shields.io/github/last-commit/Chakaliprakash/Chakaliprakash?style=flat-square)](https://github.com/Chakaliprakash/Chakaliprakash/commits)
+<a href="https://github.com/Chakaliprakash"><img src="https://komarev.com/ghpvc/?username=Chakaliprakash&style=flat-square&color=0f766e&label=PROFILE+VIEWS" alt="Profile views"/></a>
+<a href="https://github.com/Chakaliprakash?tab=repositories"><img src="https://img.shields.io/badge/Explore-My%20Repositories-0f766e?style=flat-square&logo=github&logoColor=white" alt="Explore repositories"/></a>
 
-<!-- Profile README: Prakash Chakali -->
-<div align="center">
+<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=2DD4BF&center=true&vCenter=true&width=650&lines=Building+backend+systems+with+Java+%26+Spring+Boot;Turning+DSA+patterns+into+practical+solutions;Exploring+databases%2C+concurrency+%26+applied+AI;Learning+by+building%2C+testing+%26+shipping" alt="Rotating engineering interests"/></a>
 
-# Prakash Chakali
+[Portfolio](https://prakash-chakali-portfolio.vercel.app/) · [Projects](https://prakash-chakali-portfolio.vercel.app/work) · [Resume](https://prakash-chakali-portfolio.vercel.app/documents/Prakash_Chakali_Resume.pdf) · [Contact](https://prakash-chakali-portfolio.vercel.app/contact)
 
-### Software Engineer · Java Backend Developer
-
-Building reliable backend systems, thoughtful APIs, and practical full-stack products.
-
-[Portfolio](https://prakash-chakali-portfolio.vercel.app/) · [Projects](https://prakash-chakali-portfolio.vercel.app/work) · [Resume](https://prakash-chakali-portfolio.vercel.app/documents/Prakash_Chakali_Resume.pdf) · [Repositories](https://github.com/Chakaliprakash?tab=repositories)
-
-**Hyderabad, Telangana, India**
+📍 Hyderabad, Telangana, India
 
 </div>
 
 ---
 
-## Engineering, made practical.
+## The way I build
 
-I am a software engineering student focused on Java, Spring Boot, backend development, and problem-solving. I enjoy understanding how systems work beneath their abstractions—from API design and database transactions to SQL parsing, concurrency, and retrieval systems.
+I'm a software engineering student focused on **Java backend development, Spring Boot, databases, and data structures & algorithms**.
 
-My approach is simple: understand the problem, design clear boundaries, build reliable software, and document the decisions.
+I like building projects that make me understand the engineering underneath the feature: how a booking avoids double allocation, how a query becomes an execution plan, how concurrent tasks share work, and how an AI answer can point back to its evidence.
 
-## Selected work.
+My loop is: **understand → model → implement → test → measure → improve.**
+
+## A few things I've built
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### MysteryStay
+### 🏨 MysteryStay
+**Masked hotel inventory & booking**
 
-**Intelligent masked hotel inventory platform**
-
-A modular-monolith booking platform that helps hotels distribute unsold room inventory through identity-masked deals.
+A modular-monolith concept for discovering discounted stays while keeping hotel identity masked until the right stage.
 
 Java 21 · Spring Boot · React · MySQL
 
-[Case study](https://prakash-chakali-portfolio.vercel.app/work/mysterystay) · [Repository](https://github.com/Chakaliprakash/mystery_stay) · [Live site](https://mysterystay-six.vercel.app/)
+[Case study](https://prakash-chakali-portfolio.vercel.app/work/mysterystay) · [Repository](https://github.com/Chakaliprakash/mystery_stay) · [Live](https://mysterystay-six.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
 
-### CiteWise
+### 📚 CiteWise
+**Document Q&A with source citations**
 
-**Source-cited document research assistant**
-
-A document Q&A application using text extraction, chunking, BM25 retrieval, and Gemini-generated answers grounded in source citations.
+A document research assistant that extracts text, retrieves relevant chunks with BM25, and grounds generated answers in source excerpts.
 
 Java 21 · Spring Boot · React · Gemini
 
-[Case study](https://prakash-chakali-portfolio.vercel.app/work/citewise) · [Repository](https://github.com/Chakaliprakash/CiteWise) · [Live site](https://citewise-theta.vercel.app/)
+[Case study](https://prakash-chakali-portfolio.vercel.app/work/citewise) · [Repository](https://github.com/Chakaliprakash/CiteWise) · [Live](https://citewise-theta.vercel.app/)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### MiniDB
+### 🛡️ SentinelX
+**Security event analysis**
 
-**In-memory relational database engine**
-
-A Java implementation exploring SQL parsing, command execution, in-memory row storage, and primary-key indexing.
-
-Java 21 · SQL · HashMap
-
-[Case study](https://prakash-chakali-portfolio.vercel.app/work/minidb) · [Repository](https://github.com/Chakaliprakash/MiniDB)
-
-</td>
-<td width="50%" valign="top">
-
-### SentinelX
-
-**Cybersecurity detection and response platform**
-
-A Java-first security monitoring platform with explainable detection rules, event correlation, actor risk scoring, and investigation workflows.
+A Java-first security monitoring project exploring explainable detection rules, event correlation, risk scoring, and investigation workflows.
 
 Java 21 · Spring Boot · MySQL · React
 
 [Case study](https://prakash-chakali-portfolio.vercel.app/work/sentinelx) · [Repository](https://github.com/Chakaliprakash/SentinelX)
 
 </td>
+<td width="50%" valign="top">
+
+### 🧩 MiniDB
+**An in-memory database engine**
+
+A small Java database implementation with SQL-like parsing, command execution, row storage, and primary-key indexing.
+
+Java 21 · SQL · HashMap
+
+[Case study](https://prakash-chakali-portfolio.vercel.app/work/minidb) · [Repository](https://github.com/Chakaliprakash/MiniDB)
+
+</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### LogSentry
+### ⚙️ LogSentry
+**Concurrent log analysis**
 
-**Multithreaded log analysis**
+A Core Java CLI that explores parallel log searching, filtering, and aggregation with executor services.
 
-A Core Java command-line tool for parallel log searching, filtering, and analysis using executor services.
-
-Core Java · Concurrency · Maven
+Java · Concurrency · Maven
 
 [Repository](https://github.com/Chakaliprakash/LogSentry)
 
 </td>
 <td width="50%" valign="top">
 
-### DSA Contest Arena
+### 🏁 DSA Contest Arena
+**A contest-first practice workspace**
 
-**Competitive programming workspace**
-
-A unified contest and problem-practice dashboard for Codeforces, CodeChef, and LeetCode.
+A unified dashboard for contest discovery and problem practice across Codeforces, CodeChef, and LeetCode.
 
 JavaScript · HTML · CSS
 
-[Repository](https://github.com/Chakaliprakash/DSA-Contest-Arena) · [Live site](https://dsa-contest-arena.vercel.app/)
+[Repository](https://github.com/Chakaliprakash/DSA-Contest-Arena) · [Live](https://dsa-contest-arena.vercel.app/)
 
 </td>
 </tr>
 </table>
 
-[Explore all projects and case studies →](https://prakash-chakali-portfolio.vercel.app/work)
-
----
-
-## The technology.
-
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,js,react,mysql,postgres,docker,git,github,idea,postman&perline=6" alt="Technology stack icons"/>
+[**Explore all projects and case studies →**](https://prakash-chakali-portfolio.vercel.app/work)
 
 </div>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## My engineering playground
 
-**Backend engineering**
+| Area | What I'm exploring | Related work |
+|---|---|---|
+| **Backend systems** | REST API design, Spring Boot, security, persistence, transactions | MysteryStay · RentalMate |
+| **Data & databases** | SQL, indexing, query execution, relational modelling | MiniDB · Finix Banking |
+| **Concurrency** | Threads, executors, parallel processing, safe aggregation | LogSentry |
+| **Applied AI** | Retrieval, prompt orchestration, grounded responses | CiteWise · SpringAI |
+| **Problem solving** | Arrays, graphs, greedy, binary search, recursion, dynamic programming | [Java DSA](https://github.com/Chakaliprakash/Dsa_Java) |
+| **Developer tools** | Automation, contest feeds, workflows, reliable sync | DSA Contest Arena |
 
-Java · Spring Boot · Spring Security · REST APIs · Hibernate · JPA
-
-**Data and persistence**
-
-MySQL · SQL · PostgreSQL · H2 · Redis
-
-</td>
-<td width="50%" valign="top">
-
-**Frontend**
-
-JavaScript · React · HTML · CSS · Vite
-
-**Tools and workflow**
-
-Git · GitHub Actions · Docker · Maven · Postman · IntelliJ IDEA
-
-</td>
-</tr>
-</table>
-
-## How I approach engineering.
-
-- **Reliability first.** Protect data consistency and make failure states predictable.
-- **Understand the internals.** Learn the fundamentals behind frameworks, databases, and algorithms.
-- **Clear boundaries.** Keep controllers, services, domain logic, and persistence responsibilities focused.
-- **Practical problem-solving.** Use data structures and algorithms where they improve real system behavior.
-
-## Problem-solving.
-
-I practice Data Structures and Algorithms in Java, focusing on arrays, hashing, two pointers, sliding windows, binary search, greedy algorithms, recursion, graphs, and dynamic programming.
-
-[Explore my Java DSA practice →](https://github.com/Chakaliprakash/Dsa_Java)
-
-## Experience and education.
-
-**Software Development Intern — MysteryStay**  
-Full-stack hotel inventory platform using Java, Spring Boot, React, MySQL, Hibernate, and JPA.
-
-**Codegnan IT Solutions — CiteWise Hackathon**  
-Led a three-member team in a 12-hour build, developing Java 21 and Spring Boot APIs with Gemini-powered document Q&A.
-
-**Sri Indu College of Engineering and Technology**  
-B.Tech, Computer Science and Engineering (Cyber Security) · 2022–2026
-
----
+## Technology stack
 
 <div align="center">
 
-## GitHub at a glance.
+<img src="https://skillicons.dev/icons?i=java,spring,js,react,mysql,postgres,redis,docker,maven,git,github,idea,postman&perline=7" alt="Java, Spring, JavaScript, React, databases and developer tools"/>
+
+</div>
+
+**Backend:** Java · Spring Boot · Spring Security · Spring Data JPA · Hibernate · REST APIs  
+**Data:** MySQL · PostgreSQL · SQL · H2 · Redis  
+**Frontend:** JavaScript · React · HTML · CSS · Vite  
+**Tools:** Maven · Git · GitHub Actions · Docker · Postman · IntelliJ IDEA
+
+## Problem-solving mindset
+
+I practice DSA primarily in **Java**. I focus on recognising patterns, proving the approach, analysing complexity, and writing clean implementations—not just collecting solved counts.
+
+Current pattern map:
+- Arrays, strings, hashing, prefix sums
+- Two pointers and sliding window
+- Binary search and sorting
+- Greedy, recursion, and backtracking
+- Trees, graphs, heaps, and dynamic programming
+
+[Browse my Java DSA solutions →](https://github.com/Chakaliprakash/Dsa_Java)
+
+## Learning & experience
+
+- **Software Development Intern — MysteryStay:** Worked on a hotel inventory platform using Java, Spring Boot, React, MySQL, Hibernate, and JPA.
+- **CiteWise Hackathon — Codegnan IT Solutions:** Led a three-member team during a 12-hour build, developing Java 21 / Spring Boot APIs and Gemini-powered document Q&A.
+- **B.Tech, Computer Science and Engineering (Cyber Security)** — Sri Indu College of Engineering and Technology · 2022–2026.
+
+## GitHub activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Chakaliprakash&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub profile statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chakaliprakash&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Chakaliprakash&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chakaliprakash&layout=compact&hide_border=true&theme=transparent" alt="Most used languages"/>
 
 <img width="95%" src="https://streak-stats.demolab.com?user=Chakaliprakash&hide_border=true&theme=transparent" alt="GitHub contribution streak"/>
 
 </div>
 
-## Let's build something useful.
+---
+
+<div align="center">
+
+### Interested in building something useful together?
 
 Open to learning, collaboration, and practical software engineering opportunities.
 
 [Portfolio](https://prakash-chakali-portfolio.vercel.app/) · [GitHub](https://github.com/Chakaliprakash) · [Contact](https://prakash-chakali-portfolio.vercel.app/contact)
 
-<sub>Designed with clarity. Built with curiosity. Improved through consistency.</sub>
+<sub>Build with intent. Understand the internals. Improve every iteration.</sub>
 
 </div>
