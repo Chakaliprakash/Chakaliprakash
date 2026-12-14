@@ -57,7 +57,7 @@ Hotels carry perishable unsold room inventory, yet public discounting erodes bra
 </td>
 <td width="20%" valign="top">
 
-<a href="https://prakash-chakali-portfolio.vercel.app/work/bidsecure"><img src="https://raw.githubusercontent.com/Chakaliprakash/Chakaliprakash/main/assets/projects/bidsecure.webp" width="100%" alt="BidSecure"/></a>
+<a href="https://prakash-chakali-portfolio.vercel.app/work/bidsecure"><img src="https://cdn.prod.website-files.com/681a9cdb0eaf1a584a7bc12f/68fe322b97c2915f39074b94_67ba49922182069b374c6293_thumbnail.jpeg" width="100%" alt="BidSecure"/></a>
 
 <sub>Secure Real-Time Auction Backend · Backend System</sub>
 
@@ -70,7 +70,7 @@ Simultaneous bid submissions can cause lost updates, race conditions, and unauth
 </td>
 <td width="20%" valign="top">
 
-<a href="https://prakash-chakali-portfolio.vercel.app/work/minidb"><img src="https://raw.githubusercontent.com/Chakaliprakash/Chakaliprakash/main/assets/projects/minidb.webp" width="100%" alt="MiniDB"/></a>
+<a href="https://prakash-chakali-portfolio.vercel.app/work/minidb"><img src="https://d3f1iyfxxz8i1e.cloudfront.net/courses/course_image/c08ac9fccfac.jpg" width="100%" alt="MiniDB"/></a>
 
 <sub>In-Memory SQL Database Engine · Core Java</sub>
 
