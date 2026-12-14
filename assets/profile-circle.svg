@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <defs><clipPath id="circle"><circle cx="120" cy="120" r="112"/></clipPath></defs>
+  <circle cx="120" cy="120" r="116" fill="#F5F5F7"/>
+  <image href="https://prakash-chakali-portfolio.vercel.app/images/profile.jpg" x="8" y="8" width="224" height="224" clip-path="url(#circle)" preserveAspectRatio="xMidYMid slice"/>
+</svg>
