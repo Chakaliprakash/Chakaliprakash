@@ -1,20 +1,14 @@
 <div align="center">
 
 <a href="https://prakash-chakali-portfolio.vercel.app/">
-  <img src="https://prakash-chakali-portfolio.vercel.app/images/profile.jpg" width="132" height="132" alt="Prakash Chakali" style="border-radius: 50%;" />
+  <img src="./assets/portfolio-hero.svg" width="100%" alt="Prakash Chakali — Java Backend Engineer, System Design and Problem Solving" />
 </a>
 
-# Prakash Chakali.
-### The best way to build the systems you rely on.
-
-**Java Backend Engineer · System Design · Problem Solving**
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-OPEN-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://prakash-chakali-portfolio.vercel.app/)
-[![Resume](https://img.shields.io/badge/RESUME-PDF-374151?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://prakash-chakali-portfolio.vercel.app/documents/Prakash_Chakali_Resume.pdf)
-[![GitHub](https://img.shields.io/badge/GITHUB-PROFILE-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Chakaliprakash)
-[![Contact](https://img.shields.io/badge/CONTACT-ASK%20PRAKASH-0F766E?style=for-the-badge&logo=minutemailer&logoColor=white)](https://prakash-chakali-portfolio.vercel.app/contact)
-
-**IN · Hyderabad, Telangana, India**
+[Overview](https://prakash-chakali-portfolio.vercel.app/)　·　
+[Projects](https://prakash-chakali-portfolio.vercel.app/work)　·　
+[Stack](https://prakash-chakali-portfolio.vercel.app/stack)　·　
+[About](https://prakash-chakali-portfolio.vercel.app/about)　·　
+[Contact](https://prakash-chakali-portfolio.vercel.app/contact)
 
 </div>
 
