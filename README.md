@@ -16,25 +16,22 @@
 
 <div align="center">
 
-[Overview](https://prakash-chakali-portfolio.vercel.app/)　·　
-[Projects](https://prakash-chakali-portfolio.vercel.app/work)　·　
-[Stack](https://prakash-chakali-portfolio.vercel.app/stack)　·　
-[About](https://prakash-chakali-portfolio.vercel.app/about)　·　
-[Contact](https://prakash-chakali-portfolio.vercel.app/contact)
 
-</div>
-
-## Focus areas
 
 <div align="center">
 
-| ☕ Java & Spring Boot | 🛡️ Security & Auth | 🗄️ Database Internals |
-|:---:|:---:|:---:|
-| [Explore work](https://prakash-chakali-portfolio.vercel.app/work) | [BidSecure](https://prakash-chakali-portfolio.vercel.app/work/bidsecure) | [MiniDB](https://prakash-chakali-portfolio.vercel.app/work/minidb) |
+### Focus areas
 
-| ✨ AI & Retrieval | ⚛️ Full-Stack React | 🔐 Cybersecurity |
-|:---:|:---:|:---:|
-| [CiteWise](https://prakash-chakali-portfolio.vercel.app/work/citewise) | [MysteryStay](https://prakash-chakali-portfolio.vercel.app/work/mysterystay) | [SentinelX](https://prakash-chakali-portfolio.vercel.app/work/sentinelx) |
+<table>
+<tr>
+<td align="left" width="16%"><img src="https://img.icons8.com/color/48/java-coffee-cup-logo.png" width="30"/><br/><b>Java & Spring Boot</b></td>
+<td align="left" width="16%"><img src="https://img.icons8.com/color/48/lock--v1.png" width="30"/><br/><b>Security & Auth</b></td>
+<td align="left" width="16%"><img src="https://img.icons8.com/color/48/database.png" width="30"/><br/><b>Database Internals</b></td>
+<td align="left" width="16%"><img src="https://img.icons8.com/color/48/globe--v1.png" width="30"/><br/><b>AI & Retrieval</b></td>
+<td align="left" width="16%"><img src="https://img.icons8.com/color/48/react-native.png" width="30"/><br/><b>Full-Stack React</b></td>
+<td align="left" width="16%"><img src="https://img.icons8.com/color/48/security-shield-green.png" width="30"/><br/><b>Cybersecurity</b></td>
+</tr>
+</table>
 
 </div>
 
@@ -44,13 +41,11 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="20%" valign="top">
 
-<a href="https://prakash-chakali-portfolio.vercel.app/work/mysterystay">
-<img src="https://prakash-chakali-portfolio.vercel.app/images/mysterystay.jpg" width="100%" alt="MysteryStay project preview"/>
-</a>
+<a href="https://prakash-chakali-portfolio.vercel.app/work/mysterystay"><img src="https://prakash-chakali-portfolio.vercel.app/images/mysterystay.jpg" width="100%" alt="MysteryStay"/></a>
 
-**Hotel Inventory Brokerage Platform** · <sub>LIVE</sub>
+<sub>Hotel Inventory Brokerage Platform · Live</sub>
 
 ### [MysteryStay](https://prakash-chakali-portfolio.vercel.app/work/mysterystay)
 
@@ -59,13 +54,11 @@ Hotels carry perishable unsold room inventory, yet public discounting erodes bra
 [Case study](https://prakash-chakali-portfolio.vercel.app/work/mysterystay) · [GitHub](https://github.com/Chakaliprakash/mystery_stay) · [Live demo](https://mysterystay-six.vercel.app/)
 
 </td>
-<td width="50%" valign="top">
+<td width="20%" valign="top">
 
-<a href="https://prakash-chakali-portfolio.vercel.app/work/bidsecure">
-<img src="https://prakash-chakali-portfolio.vercel.app/images/projects.jpg" width="100%" alt="BidSecure project preview"/>
-</a>
+<a href="https://prakash-chakali-portfolio.vercel.app/work/bidsecure"><img src="https://prakash-chakali-portfolio.vercel.app/images/projects.jpg" width="100%" alt="BidSecure"/></a>
 
-**Secure Real-Time Auction Backend** · <sub>BACKEND SYSTEM</sub>
+<sub>Secure Real-Time Auction Backend · Backend System</sub>
 
 ### [BidSecure](https://prakash-chakali-portfolio.vercel.app/work/bidsecure)
 
@@ -74,15 +67,11 @@ Simultaneous bid submissions can cause lost updates, race conditions, and unauth
 [Case study](https://prakash-chakali-portfolio.vercel.app/work/bidsecure) · [GitHub](https://github.com/Chakaliprakash)
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="20%" valign="top">
 
-<a href="https://prakash-chakali-portfolio.vercel.app/work/minidb">
-<img src="https://prakash-chakali-portfolio.vercel.app/images/skills.jpg" width="100%" alt="MiniDB project preview"/>
-</a>
+<a href="https://prakash-chakali-portfolio.vercel.app/work/minidb"><img src="https://prakash-chakali-portfolio.vercel.app/images/skills.jpg" width="100%" alt="MiniDB"/></a>
 
-**In-Memory SQL Database Engine** · <sub>CORE JAVA</sub>
+<sub>In-Memory SQL Database Engine · Core Java</sub>
 
 ### [MiniDB](https://prakash-chakali-portfolio.vercel.app/work/minidb)
 
@@ -91,13 +80,11 @@ High-level ORMs hide how SQL tokenization, query parsing, indexing, and row stor
 [Case study](https://prakash-chakali-portfolio.vercel.app/work/minidb) · [GitHub](https://github.com/Chakaliprakash/MiniDB)
 
 </td>
-<td width="50%" valign="top">
+<td width="20%" valign="top">
 
-<a href="https://prakash-chakali-portfolio.vercel.app/work/sentinelx">
-<img src="https://prakash-chakali-portfolio.vercel.app/images/hero.jpg" width="100%" alt="SentinelX project preview"/>
-</a>
+<a href="https://prakash-chakali-portfolio.vercel.app/work/sentinelx"><img src="https://prakash-chakali-portfolio.vercel.app/images/hero.jpg" width="100%" alt="SentinelX"/></a>
 
-**Cybersecurity Detection Platform** · <sub>IN DEVELOPMENT</sub>
+<sub>Cybersecurity Detection Platform · In development</sub>
 
 ### [SentinelX](https://prakash-chakali-portfolio.vercel.app/work/sentinelx)
 
@@ -106,15 +93,11 @@ Security teams face noisy login anomalies and duplicate alerts across distribute
 [Case study](https://prakash-chakali-portfolio.vercel.app/work/sentinelx) · [GitHub](https://github.com/Chakaliprakash/SentinelX)
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="20%" valign="top">
 
-<a href="https://prakash-chakali-portfolio.vercel.app/work/citewise">
-<img src="https://prakash-chakali-portfolio.vercel.app/images/about.jpg" width="100%" alt="CiteWise project preview"/>
-</a>
+<a href="https://prakash-chakali-portfolio.vercel.app/work/citewise"><img src="https://prakash-chakali-portfolio.vercel.app/images/about.jpg" width="100%" alt="CiteWise"/></a>
 
-**AI-Powered Document Research Platform** · <sub>CODEGNAN HACKATHON BUILD</sub>
+<sub>AI-Powered Document Research Platform · Codegnan Hackathon Build</sub>
 
 ### [CiteWise](https://prakash-chakali-portfolio.vercel.app/work/citewise)
 
@@ -123,21 +106,14 @@ General LLM responses often lack verifiable grounding in uploaded source documen
 [Case study](https://prakash-chakali-portfolio.vercel.app/work/citewise) · [GitHub](https://github.com/Chakaliprakash/CiteWise) · [Live demo](https://citewise-theta.vercel.app/)
 
 </td>
-<td width="50%" valign="middle">
-
-<div align="center">
-
-### More work & case studies
-
-Explore the complete project collection, technical decisions, architecture diagrams and interactive simulations.
-
-[**OPEN PROJECT PORTFOLIO ↗**](https://prakash-chakali-portfolio.vercel.app/work)
-
-</div>
-
-</td>
 </tr>
 </table>
+
+<div align="right">
+
+[‹](https://prakash-chakali-portfolio.vercel.app/work)　[›](https://prakash-chakali-portfolio.vercel.app/work)　[View all projects ↗](https://prakash-chakali-portfolio.vercel.app/work)
+
+</div>
 
 ---
 
