@@ -1,8 +1,15 @@
 <div align="center">
 
-<a href="https://prakash-chakali-portfolio.vercel.app/">
-  <img src="./assets/portfolio-hero.svg" width="100%" alt="Prakash Chakali — Java Backend Engineer, System Design and Problem Solving" />
-</a>
+<table>
+<tr>
+<td width="190" align="center" valign="middle">
+<a href="https://prakash-chakali-portfolio.vercel.app/"><img src="./assets/profile-circle.svg" width="160" alt="Prakash Chakali profile photo"/></a>
+</td>
+<td align="left" valign="middle">
+<h1>Prakash Chakali. The best way to build the systems you rely on.</h1>
+</td>
+</tr>
+</table>
 
 [Overview](https://prakash-chakali-portfolio.vercel.app/)　·　
 [Projects](https://prakash-chakali-portfolio.vercel.app/work)　·　
@@ -13,12 +20,6 @@
 </div>
 
 ---
-
-<div align="center">
-
-
-
-<div align="center">
 
 ### Focus areas
 
