@@ -3,7 +3,7 @@
 <table>
 <tr>
 <td width="190" align="center" valign="middle">
-<a href="https://prakash-chakali-portfolio.vercel.app/"><img src="./assets/profile-circle.svg" width="160" alt="Prakash Chakali profile photo"/></a>
+<a href="https://prakash-chakali-portfolio.vercel.app/"><img src="https://prakash-chakali-portfolio.vercel.app/images/profile.jpg" width="160" height="160" alt="Prakash Chakali profile photo" style="border-radius:50%; object-fit:cover;"/></a>
 </td>
 <td align="left" valign="middle">
 <h1>Prakash Chakali. The best way to build the systems you rely on.</h1>
