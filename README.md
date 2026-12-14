@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://prakash-chakali-portfolio.vercel.app/">
-  <img src="https://prakash-chakali-portfolio.vercel.app/images/profile.jpg" width="132" height="132" alt="Prakash Chakali" />
+  <img src="https://prakash-chakali-portfolio.vercel.app/images/profile.jpg" width="132" height="132" alt="Prakash Chakali" style="border-radius: 50%;" />
 </a>
 
 # Prakash Chakali.
