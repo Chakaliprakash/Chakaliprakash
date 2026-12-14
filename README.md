@@ -44,7 +44,7 @@
 <tr>
 <td width="20%" valign="top">
 
-<a href="https://prakash-chakali-portfolio.vercel.app/work/mysterystay"><img src="https://images.unsplash.com/photo-1780689436914-2e87323985e9?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=85&w=1200" width="100%" alt="MysteryStay"/></a>
+<a href="https://prakash-chakali-portfolio.vercel.app/work/mysterystay"><img src="https://prakash-chakali-portfolio.vercel.app/images/mysterystay.jpg" width="100%" alt="MysteryStay"/></a>
 
 <sub>Hotel Inventory Brokerage Platform · Live</sub>
 
@@ -57,7 +57,7 @@ Hotels carry perishable unsold room inventory, yet public discounting erodes bra
 </td>
 <td width="20%" valign="top">
 
-<a href="https://prakash-chakali-portfolio.vercel.app/work/bidsecure"><img src="https://miro.medium.com/1%2AWKN3syJZPJf2VVtVe_62pQ.png" width="100%" alt="BidSecure"/></a>
+<a href="https://prakash-chakali-portfolio.vercel.app/work/bidsecure"><img src="https://prakash-chakali-portfolio.vercel.app/images/projects.jpg" width="100%" alt="BidSecure"/></a>
 
 <sub>Secure Real-Time Auction Backend · Backend System</sub>
 
@@ -70,7 +70,7 @@ Simultaneous bid submissions can cause lost updates, race conditions, and unauth
 </td>
 <td width="20%" valign="top">
 
-<a href="https://prakash-chakali-portfolio.vercel.app/work/minidb"><img src="https://www.wasilzafar.com/images/series/database-mastery/mysql-storage-engine-architecture.webp" width="100%" alt="MiniDB"/></a>
+<a href="https://prakash-chakali-portfolio.vercel.app/work/minidb"><img src="https://prakash-chakali-portfolio.vercel.app/images/skills.jpg" width="100%" alt="MiniDB"/></a>
 
 <sub>In-Memory SQL Database Engine · Core Java</sub>
 
@@ -83,7 +83,7 @@ High-level ORMs hide how SQL tokenization, query parsing, indexing, and row stor
 </td>
 <td width="20%" valign="top">
 
-<a href="https://prakash-chakali-portfolio.vercel.app/work/sentinelx"><img src="https://chicnest.tech/assets/img/dashboard-preview.png" width="100%" alt="SentinelX"/></a>
+<a href="https://prakash-chakali-portfolio.vercel.app/work/sentinelx"><img src="https://prakash-chakali-portfolio.vercel.app/images/hero.jpg" width="100%" alt="SentinelX"/></a>
 
 <sub>Cybersecurity Detection Platform · In development</sub>
 
@@ -96,7 +96,7 @@ Security teams face noisy login anomalies and duplicate alerts across distribute
 </td>
 <td width="20%" valign="top">
 
-<a href="https://prakash-chakali-portfolio.vercel.app/work/citewise"><img src="https://www.mojar.ai/assets/images/blog/legal-teams/mojar-rag-legal-knowledge-management-hero.jpg" width="100%" alt="CiteWise"/></a>
+<a href="https://prakash-chakali-portfolio.vercel.app/work/citewise"><img src="https://prakash-chakali-portfolio.vercel.app/images/about.jpg" width="100%" alt="CiteWise"/></a>
 
 <sub>AI-Powered Document Research Platform · Codegnan Hackathon Build</sub>
 
