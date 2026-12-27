@@ -235,6 +235,24 @@ Built the full-stack MysteryStay platform using Java, Spring Boot, React.js, MyS
 ## Repository map
 
 <!-- AUTO-REPOSITORY-MAP:START -->
+| Repository | Focus |
+|---|---|
+| [Nexgile-WealthAgent-Portal](https://github.com/Chakaliprakash/Nexgile-WealthAgent-Portal) | Enterprise Wealth Management & Institutional Retirement Portal (Spring Boot, JDBC, MySQL, Spring AI, React) |
+| [SentinelX](https://github.com/Chakaliprakash/SentinelX) | Java-based intelligent cyber attack detection and response platform. |
+| [PrakashChakali_portfolio](https://github.com/Chakaliprakash/PrakashChakali_portfolio) | JavaScript project |
+| [PlacementManagement_System-Assessment-](https://github.com/Chakaliprakash/PlacementManagement_System-Assessment-) | Java project |
+| [CiteWise](https://github.com/Chakaliprakash/CiteWise) | JavaScript project |
+| [DSA-Contest-Arena](https://github.com/Chakaliprakash/DSA-Contest-Arena) | JavaScript project |
+| [Dsa_Java](https://github.com/Chakaliprakash/Dsa_Java) | Java project |
+| [MysteryStay](https://github.com/Chakaliprakash/MysteryStay) | Java project |
+| [Finix_BankingFInancialTransaction](https://github.com/Chakaliprakash/Finix_BankingFInancialTransaction) | Java project |
+| [SpringAI](https://github.com/Chakaliprakash/SpringAI) | Java project |
+| [MiniDB](https://github.com/Chakaliprakash/MiniDB) | An in-memory relational database management system (DBMS) written in Java 21. |
+| [LogSentry](https://github.com/Chakaliprakash/LogSentry) | A Multithreaded Log Analyzer & Search Engine in Core Java |
+| [Secure-Digital-Wallet--Banking-API](https://github.com/Chakaliprakash/Secure-Digital-Wallet--Banking-API) | JavaScript project |
+| [AI-Email-Generator](https://github.com/Chakaliprakash/AI-Email-Generator) | JavaScript project |
+| [Ecommerce](https://github.com/Chakaliprakash/Ecommerce) | JavaScript project |
+| [Leave-Management-System](https://github.com/Chakaliprakash/Leave-Management-System) | Java project |
 <!-- AUTO-REPOSITORY-MAP:END -->
 
 ---
