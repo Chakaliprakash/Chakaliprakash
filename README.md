@@ -52,7 +52,7 @@
 
 Hotels carry perishable unsold room inventory, yet public discounting erodes brand pricing parity.
 
-[Case study](https://prakash-chakali-portfolio.vercel.app/work/mysterystay) · [GitHub](https://github.com/Chakaliprakash/mystery_stay) · [Live demo](https://mysterystay-six.vercel.app/)
+[Case study](https://prakash-chakali-portfolio.vercel.app/work/mysterystay) · [GitHub](https://github.com/Chakaliprakash/MysteryStay) · [Live demo](https://mysterystay-six.vercel.app/)
 
 </td>
 <td width="20%" valign="top">
@@ -229,6 +229,13 @@ Built the full-stack MysteryStay platform using Java, Spring Boot, React.js, MyS
 - Cybersecurity Essentials — Cisco Networking Academy
 
 [**Read more about me ↗**](https://prakash-chakali-portfolio.vercel.app/about)
+
+---
+
+## Repository map
+
+<!-- AUTO-REPOSITORY-MAP:START -->
+<!-- AUTO-REPOSITORY-MAP:END -->
 
 ---
 
